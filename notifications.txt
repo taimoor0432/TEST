@@ -1,5 +1,5 @@
-libraries = v1.2
-notification = v1.2
+libraries = v1.3
+notification = v1.3
 
 text = SpideyHax
 global = true

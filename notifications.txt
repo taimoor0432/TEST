@@ -1,5 +1,5 @@
-libraries = v1.0
-notification = v1.0
+libraries = v1.1
+notification = v1.1
 
 text = SpideyHax Test Premium
 global = true

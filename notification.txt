@@ -1,7 +1,7 @@
-libraries = v1.5
-notification = v1.5
+libraries = v1.6
+notification = v1.6
 
-text = SpideyHax 4.7.0 (Premium)
+text = SpideyHax 4.7.0 
 global = true
 korea = true
 taiwan = true

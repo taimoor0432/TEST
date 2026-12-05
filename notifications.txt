@@ -1,0 +1,14 @@
+libraries = v1.0
+notification = v1.0
+
+text = SpideyHax Test Premium
+global = true
+korea = true
+taiwan = true
+vietnam = true
+esp = true
+espaim = true
+telegram = false
+telegramLink = https://t.me/spideyhax
+telegramName = Spideyhax
+end

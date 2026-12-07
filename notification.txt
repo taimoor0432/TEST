@@ -1,4 +1,4 @@
-libraries = v4.2
+libraries = v4.3
 notification = v2.2
 
 text = SpideyHax 4.7.0

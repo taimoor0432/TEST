@@ -1,11 +1,12 @@
-libraries = v3.9
-notification = v2.2
+libraries = v4.0
+notification = v2.0
 
-text = SpideyHax 4.7.0 64Bit
+text = SpideyHax 4.7.0
 global = true
 korea = true
 taiwan = true
 vietnam = true
+flash = true
 esp = true
 espaim = true
 telegram = false

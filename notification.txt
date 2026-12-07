@@ -1,7 +1,7 @@
 libraries = v3.8
-notification = v2.1
+notification = v2.2
 
-text = SpideyHax 4.7.0
+text = SpideyHax 4.7.0 64Bit
 global = true
 korea = true
 taiwan = true

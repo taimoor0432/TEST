@@ -15,4 +15,4 @@ notification update = v1.4
 notification text = Welcome to Spideyhax
 
 auto mode = true
-manual mode = true
+manual mode = false

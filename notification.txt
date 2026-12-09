@@ -9,7 +9,7 @@ vietnam = true
 flash = true
 esp = true
 espaim = true
-telegram = false
-telegramLink = https://t.me/spideyhax
-telegramName = Spideyhax
+telegram = true
+telegramLink = https://t.me/SpideySetup
+telegramName = pideySetup
 end

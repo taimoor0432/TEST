@@ -1,4 +1,4 @@
-libraries = v1.6
+libraries = v1.7
 
 global = true
 korea = true
@@ -15,4 +15,4 @@ notification update = v1.6
 notification text = Welcome to Spideyhax
 
 auto mode = true
-manual mode = false
+manual mode = m

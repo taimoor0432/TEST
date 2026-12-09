@@ -1,4 +1,4 @@
-libraries = v1.7
+libraries = v1.6
 
 global = true
 korea = true

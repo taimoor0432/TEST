@@ -10,8 +10,8 @@ telegram = false
 telegram name = SpideySetup
 telegram link = https://t.me/SpideySetup
 
-notify = false
-notification update = v1.5
+notify = true
+notification update = v1.6
 notification text = Welcome to Spideyhax
 
 auto mode = true

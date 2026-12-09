@@ -1,4 +1,4 @@
-libraries = v1.3
+libraries = v1.4
 
 global = true
 korea = true
@@ -6,12 +6,12 @@ taiwan = true
 vietnam = true
 flash = true
 
-telegram = true
+telegram = false
 telegram name = SpideySetup
 telegram link = https://t.me/SpideySetup
 
 notify = false
-notification update = v1.3
+notification update = v1.4
 notification text = Welcome to Spideyhax
 
 auto mode = true

@@ -1,15 +1,19 @@
-libraries = v4.9
-notification = v2.6
+# Remote Configuration for Spideyhax / Spy App
+libraries = v1.2
+notification = v1.2
+notify = true
 
-text = SpideyHax 4.7.0
+# Region / Version Safety Status (true = Safe, false = Risk, m = Maintenance)
 global = true
 korea = true
 taiwan = true
 vietnam = true
 flash = true
-esp = true
-espaim = true
+
+# Telegram link visibility (true = show, false = hide, spam = show + auto-open)
 telegram = true
-telegramLink = https://t.me/SpideySetup
-telegramName = pideySetup
+
+# Announcement Banner Text (starts with text= and ends with end)
+text =
+Removing any game version will clean and delete all associated data securely. Keep your app updated!
 end

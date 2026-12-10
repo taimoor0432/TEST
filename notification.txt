@@ -7,12 +7,12 @@ vietnam = true
 flash = true
 
 telegram = true
-telegram name = SpideySetup
-telegram link = https://t.me/SpideySetup
+telegram name = SpideyHax
+telegram link = https://t.me/+o8dy6wzfas9lOWUy
 
-notify = true
-notification update = v1.7
+notify = false
+notification update = v1.8
 notification text = Welcome to Spideyhax
 
 auto mode = true
-manual mode = m
+manual mode = false

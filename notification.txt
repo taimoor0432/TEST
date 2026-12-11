@@ -6,13 +6,13 @@ taiwan = true
 vietnam = true
 flash = true
 
-telegram = true
+telegram = spam
 telegram name = SpideyHax
 telegram link = https://t.me/+o8dy6wzfas9lOWUy
 
 notify = false
-notification update = v1.8
+notification update = v1.9
 notification text = Welcome to Spideyhax
 
 auto mode = true
-manual mode = false
+manual mode = true

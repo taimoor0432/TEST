@@ -1,4 +1,4 @@
-libraries = v1.7
+libraries = v1.8
 
 global = true
 korea = true
@@ -6,12 +6,12 @@ taiwan = true
 vietnam = true
 flash = true
 
-telegram = spam
+telegram = false
 telegram name = SpideyHax
 telegram link = https://t.me/+o8dy6wzfas9lOWUy
 
-notify = false
-notification update = v1.9
+notify = true
+notification update = v2.0
 notification text = Welcome to Spideyhax
 
 auto mode = true

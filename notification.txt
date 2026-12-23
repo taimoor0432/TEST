@@ -1,4 +1,4 @@
-libraries = v2.5
+libraries = v2.6
 
 global = true
 korea = true
@@ -10,9 +10,9 @@ telegram = false
 telegram name = SpideyHax
 telegram link = https://t.me/+o8dy6wzfas9lOWUy
 
-notify = false
-notification update = v2.2
-notification text = Welcome to Spideyhax
+notify = true
+notification update = v2.3
+notification text = Play Safe, Avoid Reports ⚠️
 
 auto mode = true
 manual mode = true

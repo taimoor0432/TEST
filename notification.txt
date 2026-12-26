@@ -6,7 +6,7 @@ taiwan = true
 vietnam = true
 flash = true
 
-telegram = false
+telegram = spam
 telegram name = SpideyHax
 telegram link = https://t.me/+o8dy6wzfas9lOWUy
 
